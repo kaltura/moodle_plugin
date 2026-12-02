@@ -71,7 +71,7 @@ $string['time'] = 'Hora';
 $string['trace_log'] = 'Habilitar el registro de trazas';
 $string['trace_log_desc'] = 'Si se activa, todas las solicitudes y respuestas hacia y desde Kaltura se registrarán. Estos registros pueden ser utilizados por el soporte de Kaltura para diagnosticar cualquier problema encontrado. Activar esta opción puede afectar al rendimiento de Moodle. Puede descargar un archivo CSV de los registros desde <a href="{$a}">aquí</a>.';
 $string['browse_and_embed'] = 'Buscar e insertar';
-$string['enable_submission'] = 'Permitir los envíos';
+$string['enable_submission'] = 'Clonar los envíos';
 $string['enable_submission_desc'] = 'Si se activa, cualquier medio enviado a través del flujo de envío de vídeos de Kaltura se clonará con un nombre de usuario diferente para evitar su edición y eliminación.';
 $string['privacy:metadata:courseid'] = 'El ID del curso desde el que el usuario está accediendo al LTI de la plataforma';
 $string['privacy:metadata:courseidnumber'] = 'El número de identificación del curso al que el usuario está accediendo al LTI de la plataforma';
