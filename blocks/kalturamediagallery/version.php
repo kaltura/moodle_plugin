@@ -14,11 +14,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026060701;
-$plugin->release = 'Kaltura release 4.5.5';
+$plugin->version   = 2026060702;
+$plugin->release = 'Kaltura release 4.5.6';
 $plugin->requires  = 2026042000;
 $plugin->component = 'block_kalturamediagallery';
 $plugin->dependencies = array(
-    'local_kaltura' => 2026060701,
-    'local_kalturamediagallery' => 2026060701
+    'local_kaltura' => 2026060702,
+    'local_kalturamediagallery' => 2026060702
 );
