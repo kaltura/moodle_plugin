@@ -25,11 +25,11 @@ if (!defined('MOODLE_INTERNAL')) {
     die('Direct access to this script is forbidden.');
 }
 
-$plugin->version = 2026010602;
+$plugin->version = 2026010603;
 $plugin->component = 'local_mymedia';
-$plugin->release = 'Kaltura release 4.5.5';
+$plugin->release = 'Kaltura release 4.5.6';
 $plugin->requires = 2025100600;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->dependencies = array(
-    'local_kaltura' => 2026010602
+    'local_kaltura' => 2026010603
 );
